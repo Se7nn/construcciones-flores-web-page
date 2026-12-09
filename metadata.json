@@ -1,0 +1,6 @@
+{
+  "name": "Construcciones Flores EIRL",
+  "description": "Construcciones Flores EIRL en Huacho: construcción de casas completas, enchapados, remodelaciones, ampliaciones y obras industriales. Cotiza directo por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
